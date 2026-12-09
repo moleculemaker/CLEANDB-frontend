@@ -5,7 +5,6 @@ ingress:
   - cleandb.frontend.mmli1.ncsa.illinois.edu
   tls: true
   annotations:
-    cert-manager.io/cluster-issuer: letsencrypt-production
     kubernetes.io/tls-acme: "true"
     traefik.ingress.kubernetes.io/router.tls: "true"
     traefik.ingress.kubernetes.io/router.middlewares: "alphasynthesis-cleandb-prod-domain-redirect@kubernetescrd"
